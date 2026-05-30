@@ -1,0 +1,154 @@
+
+.carousel-indicators button {
+    width: 30px !important;    /* Độ dài gạch */
+    height: 3px !important;    /* Độ dày gạch */
+    background-color: #fff !important; /* Màu trắng */
+    opacity: 0.5;              /* Độ mờ cho các gạch không chọn */
+    border: none !important;
+    transition: opacity 0.3s ease;
+}
+
+.carousel-indicators button.active {
+    opacity: 1 !important;     
+}
+
+.look-img-wrapper {
+    width: 100%;
+    height: 400px; 
+    overflow: hidden;
+    border-radius: 4px;
+}
+
+.look-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    transition: transform 0.4s ease;
+}
+
+.look-img-wrapper:hover img {
+    transform: scale(1.05);
+}
+.blog-item {
+    position: relative;
+    margin-bottom: 50px;
+}
+.blog-img-part {
+    width: 90%; 
+}
+.blog-text-part {
+    background: #fff;
+    width: 85%;
+    margin-left: 20px; 
+    margin-top: -40px; 
+    padding: 20px;
+    position: relative;
+    z-index: 2;
+}
+.button-container {
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    margin-top: 20px;       
+}
+.btn-custom {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #fff;
+    color: #000;
+    border: none;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+.btn-custom .arrow {
+    color: #000;
+    opacity: 0;
+    transform: translateX(-10px);
+    transition: all 0.3s ease;
+}
+.btn-custom:hover .arrow {
+    opacity: 1;
+    transform: translateX(0);
+    margin-left: 10px;
+}
+.btn-add-bag {
+    display: inline-block;
+    padding: 15px 180px;
+    background-color: #dcdcdc; 
+    color: #222222;            
+    text-decoration: none;
+    font-weight: 800;
+    text-transform: uppercase;
+    transition: all 0.4s ease;
+}
+.btn-add-bag .arrow {
+    opacity: 0;
+    transform: translateX(-10px);
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+.btn-add-bag:hover {
+    background-color: #000 ; 
+    color: #ffffff;
+    transform: translateY(-3px); 
+}
+.btn-add-bag:hover .arrow {
+    opacity: 1;
+    transform: translateX(5px); 
+}
+.hover-underline {
+    display: inline-block;
+    cursor: pointer;
+    position: relative;
+    padding-bottom: 1px; /* Khoảng cách giữa chữ và gạch */
+    border-bottom: 2px solid transparent; /* Gạch tàng hình ban đầu */
+    transition: border-color 0.3s ease;    /* Hiệu ứng chuyển màu mượt */
+    font-weight: 200;
+    margin-bottom: 20px;
+}
+.hover-underline:hover {
+    border-bottom: 2px solid #000;
+}
+.btn-join {
+    display: inline-block;
+    padding: 10px 25px;
+    background-color: #000; /* Nền đen */
+    color: #fff;            /* Chữ trắng */
+    text-decoration: none;
+    font-weight: 600;
+    letter-spacing: 2px;
+    transition: all 0.4s ease;
+    border: 2px solid #000;
+}
+.btn-join .arrow {
+    display: inline-block;
+    opacity: 0;
+    transform: translateX(-15px);
+    transition: all 0.3s ease;
+}
+.btn-join:hover {
+    background-color: #000; 
+}
+.btn-join:hover .arrow {
+    opacity: 1;
+    transform: translateX(5px);
+}
+.container-fluid {
+    width: 100vw !important;  /* Ép rộng bằng 100% màn hình */
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw !important;
+    margin-right: -50vw !important;
+}
+footer {
+    width: 100vw !important; 
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw !important;
+    margin-right: -50vw !important;
+}
